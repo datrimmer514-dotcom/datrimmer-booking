@@ -1,56 +1,84 @@
-# Instagram captions — @gomicro.smp
+# Instagram — @gomicro.smp (Go Micro SMP)
 
-Ready-to-paste captions for the Canva posts. Swap `[quartier]` and similar placeholders before posting.
+Captions and plan for the new Canva posts, built from the account's own Instagram numbers
+(pulled 2026-11-29 through Supermetrics: 610 followers, 23 posts since Nov 2024).
 
-## 1. Booking promo — « Ta coupe. Chez toi. »
+## What's working on your account
 
-> Ta coupe. Chez toi. ✂️
-> Pas de file, pas de trafic, pas d'attente. Je me déplace à Montréal et Laval avec tout le matériel.
-> 📲 Réserve ton créneau en 1 minute — lien dans la bio.
+| Post | Reach | Saves | Shares |
+|---|---|---|---|
+| Reel "Greffe vs Micropigmentation" (Aug 2025) | 2,124 | 11 | 33 |
+| Reel "Solution 100 % garantie" (Jul 2025) | 1,328 | 1 | 3 |
+| Photo avant/après ligne frontale (Jun 2025) | 1,294 | 11 | 4 |
+| Reel consultation gratuite + téléphone (Oct 2025) | 1,046 | 3 | 7 |
+| Reel témoignage client 42 ans (Oct 2025) | 977 | 1 | 3 |
+
+**Takeaways**
+- **Graft vs SMP comparisons get the most reach and shares, by far.** Post one every month in a new form.
+- **Before/after photos get the most saves.** That means people keep them for later, and saving is a strong buying signal.
+- **Reach has dropped since summer 2026** (160–330 per post vs 500–2,000 before). The posts from that period are text-heavy and have no clear result in the first frame. Lead with the result.
+- **No posts since 2 August 2026.** Posting regularly matters more than anything else on this list.
+
+## Best times to post (Montréal time)
+
+Your followers are online the most from **12 h to 21 h** every day. The peaks are:
+- **Dimanche 19 h** (top of the week)
+- **Mardi 19 h**, **Jeudi 19 h**, **Lundi 16 h**
+- **Samedi 12 h**
+
+Avoid 2 h–5 h and Friday/Saturday before 8 h.
+
+## Captions for the new posts
+
+### 1. Greffe vs Micropigmentation (comparaison)
+
+> Greffe ou micropigmentation capillaire? 🤔
+> ❌ Chirurgie, mois de récupération, résultat incertain.
+> ✅ Sans chirurgie, résultat immédiat, effet 100 % naturel.
+> Beaucoup de nos clients viennent même après une greffe pour densifier ou corriger.
+> 📲 Consultation gratuite — lien dans la bio · 438-542-1696
 >
-> #barbiermontreal #barberMTL #coupeadomicile #mobilebarber #montreal #laval #fade #barbershopmtl
+> #MicropigmentationCapillaire #SMPMontreal #GreffeDeCheveux #Calvitie #SansChirurgie
 
-## 2. Price list — « Nos services »
+### 2. Avant / Après
 
-> Simple et clair 👇
-> ✂️ Coupe à domicile — 1h · 114,98 $
-> ✂️🧔 Coupe + Barbe — 1h30 · 149,98 $
-> ✂️ Retouche rapide — 30 min · 64,98 $
-> Déplacement inclus. Réserve via le lien dans la bio.
+> [nombre] séances. Ligne frontale redessinée, effet rasé ultra naturel. 🔥
+> Aucune chirurgie. Aucune cicatrice. Juste de la confiance.
+> 📩 Écris « AVANT » en DM pour ton évaluation gratuite.
 >
-> #barbiermontreal #barberMTL #coupeadomicile #prixbarbier #montreal #laval
+> #avantapres #SMP #MicropigmentationCapillaire #Hairline #Montreal
 
-## 3. Avant / Après
+### 3. Retrouve ta confiance (promo)
 
-> Avant ➡️ Après. [quartier], salon du client, 1h chrono. 🔥
-> Ton tour? Lien dans la bio.
+> Retrouve ta confiance. 💪
+> ✔️ Consultation gratuite
+> ✔️ Financement disponible
+> ✔️ On égalise les prix du marché, sans « job de cabochon »
+> Réserve ta place — lien dans la bio · scalpgomicro.ca
 >
-> #avantapres #transformation #fade #barberMTL #barbiermontreal #coupeadomicile
+> #SMPMontreal #MicropigmentationCapillaire #PerteDeCheveux #ConfianceEnSoi
 
-## 4. Dans le fauteuil — « Le salon vient à toi »
+### 4. FAQ (carrousel)
 
-> Le salon vient à toi. 🏠✂️
-> Pas de file. Pas de trafic. Juste une coupe propre, chez toi, à l'heure.
-> Réserve ta place — lien dans la bio.
+> Les 4 questions qu'on me pose le plus 👉 Glisse.
+> Tu en as une autre? Pose-la en commentaire, je réponds à tout. 👇
+> 📲 Consultation gratuite : scalpgomicro.ca
 >
-> #mobilebarber #barberlife #barberMTL #barbiermontreal #montreal #laval
+> #SMP #MicropigmentationCapillaire #Calvitie #FAQ #Montreal
 
 ## Stories
 
-- **Booking story:** add a **Link** sticker over the "Réserve ici ↓" space, pointing to your booking page.
-- **Price list story:** same link sticker; add a **Poll** sticker ("Coupe ou Coupe + Barbe?") to boost engagement.
-- Save both to a Highlight named **RÉSERVER** so they stay on your profile.
+- **Consultation gratuite:** put a **Link** sticker over "Réserve ici ↓" pointing to scalpgomicro.ca.
+- **Avant/Après:** add a **Poll** sticker ("Tu l'aurais deviné?" Oui / Non), then a link sticker.
+- Save both to Highlights: **RÉSULTATS** and **CONSULTATION**.
 
-## Ideas to keep the feed alive
+## Suggested month (2 posts/week + stories)
 
-- **Weekly Avant/Après** (use template 3) — every Monday.
-- **Reels:** 15-second time-lapse of a cut set to trending audio; first 2 seconds = the final look.
-- **"Dans mon kit"** carousel: show your clippers, products, and how you set up in a living room.
-- **Client spotlight:** repost a client's story (with permission) + "Merci [nom]!"
-- **Disponibilités de la semaine** story every Sunday with open slots and the link sticker.
+| Semaine | Dimanche 19 h | Mardi ou jeudi 19 h |
+|---|---|---|
+| 1 | Greffe vs SMP (post) | Reel : avant/après en 7 secondes |
+| 2 | FAQ (carrousel) | Avant/Après (post) |
+| 3 | Reel témoignage client | Retrouve ta confiance (promo) |
+| 4 | Reel : « Est-ce que ça fait mal? » nouvelle version | Avant/Après (post) |
 
-## Profile checklist
-
-- Bio: `Barbier à domicile ✂️ Montréal & Laval · Je viens chez toi · Réserve 👇`
-- Link in bio: your booking page URL
-- Highlights: RÉSERVER · PRIX · AVANT/APRÈS · AVIS
+**Reels tip:** put the final result in the first second, then show the before. Add on-screen text, because most people watch with the sound off.
