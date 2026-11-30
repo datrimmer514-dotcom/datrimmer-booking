@@ -36,7 +36,7 @@ Avoid 2 h–5 h and Friday/Saturday before 8 h.
 > ❌ Chirurgie, mois de récupération, résultat incertain.
 > ✅ Sans chirurgie, résultat immédiat, effet 100 % naturel.
 > Beaucoup de nos clients viennent même après une greffe pour densifier ou corriger.
-> 📲 Consultation gratuite — lien dans la bio · 438-542-1696
+> 📲 Consultation gratuite — lien dans la bio · 438-814-5333
 >
 > #MicropigmentationCapillaire #SMPMontreal #GreffeDeCheveux #Calvitie #SansChirurgie
 
